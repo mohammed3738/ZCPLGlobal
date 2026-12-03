@@ -257,6 +257,24 @@
       }
       }
     
+      /* TOPBAR: BUILD YOUR SERVER BUTTON */
+      .topbar-build-btn {
+        display: inline-block;
+        background-color: #ffaa17;
+        color: #18212e !important;
+        padding: 3px 14px;
+        border-radius: 4px;
+        font-size: 14px;
+        font-weight: 600;
+        line-height: 1.7;
+        white-space: nowrap;
+        transition: background-color 0.3s ease, color 0.3s ease;
+      }
+      .topbar-build-btn:hover {
+        background-color: #19c74a;
+        color: #ffffff !important;
+      }
+
     </style>
     {% block schema %}{% endblock %}
     
@@ -399,6 +417,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                       >info@zacocomputer.com</a
                     >
                   </div>
+
+                  <span class="separator mx-2">|</span>
+
+                  <div class="build-server d-flex align-items-center ms-3">
+                    <a
+                      href="{% url 'build_your_server' %}"
+                      class="topbar-build-btn"
+                      title="Build Your Own Customized Server"
+                      ><span class="fas fa-server me-1"></span>Build Your
+                      Server</a
+                    >
+                  </div>
+
                   <div class="email d-flex align-items-center ms-3">
                     <div>
                       <select
@@ -514,6 +545,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
                         </div>
                       </div>
+                    </li>
+
+                    <li class="dropdown">
+                      <a href="{% url 'build_your_server' %}" data-url="{% url 'build_your_server' %}">Build Your Server</a>
                     </li>
 
                     <li class="dropdown">
