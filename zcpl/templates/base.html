@@ -258,6 +258,10 @@
       }
     
       /* TOPBAR: BUILD YOUR SERVER BUTTON */
+      .topbar-build {
+        background: transparent;
+        padding: 0;
+      }
       .topbar-build-btn {
         display: inline-block;
         background-color: #ffaa17;
@@ -420,7 +424,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
                   <span class="separator mx-2">|</span>
 
-                  <div class="build-server d-flex align-items-center ms-3">
+                  <div class="topbar-build d-flex align-items-center ms-3">
                     <a
                       href="{% url 'build_your_server' %}"
                       class="topbar-build-btn"
@@ -545,10 +549,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
                         </div>
                       </div>
-                    </li>
-
-                    <li class="dropdown">
-                      <a href="{% url 'build_your_server' %}" data-url="{% url 'build_your_server' %}">Build Your Server</a>
                     </li>
 
                     <li class="dropdown">
